@@ -2,11 +2,9 @@
 <div align="center">
 
   "led the wolves to our door"
-<br>
+
 
 <img src="president-loki.gif" width="420"/>
-
-<br><br>
 
  "We prefer snakes to wolves."
 
