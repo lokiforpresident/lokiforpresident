@@ -1,4 +1,4 @@
-<img width="640" height="360" alt="president-loki-why-you-beef-witted-half-faced-scrubs" src="https://github.com/user-attachments/assets/1f8795b1-ab13-4600-9a72-479e360fc973" />
+<img width="640" height="270" alt="loki-presidente-loki" src="https://github.com/user-attachments/assets/cc2499f7-e91b-44f7-8534-adb3084ba8fe" />
 <div align="center">
 
   "led the wolves to our door"
